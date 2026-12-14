@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "updated": "2026-12-14",
+  "prices": [
+    {"service": "Netflix", "country": "HU", "plan": "Basic", "currency": "HUF", "priceMinor": 319000, "cycle": "MONTH", "previousPriceMinor": 299000, "since": "2026-04-08", "source": "https://www.penzcentrum.hu/szorakozas/20260406/mennyibe-kerul-a-netflix-elofizetes-havonta-igy-valtozott-a-netflix-csomagok-ara-2026-ra-1196435"},
+    {"service": "Netflix", "country": "HU", "plan": "Standard", "currency": "HUF", "priceMinor": 449000, "cycle": "MONTH", "previousPriceMinor": 399000, "since": "2026-04-08", "source": "https://www.penzcentrum.hu/szorakozas/20260406/mennyibe-kerul-a-netflix-elofizetes-havonta-igy-valtozott-a-netflix-csomagok-ara-2026-ra-1196435"},
+    {"service": "Netflix", "country": "HU", "plan": "Premium", "currency": "HUF", "priceMinor": 569000, "cycle": "MONTH", "previousPriceMinor": 509000, "since": "2026-04-08", "source": "https://www.penzcentrum.hu/szorakozas/20260406/mennyibe-kerul-a-netflix-elofizetes-havonta-igy-valtozott-a-netflix-csomagok-ara-2026-ra-1196435"},
+    {"service": "Netflix", "country": "DE", "plan": "Standard with ads", "currency": "EUR", "priceMinor": 699, "cycle": "MONTH", "previousPriceMinor": 499, "since": "2026-09-07", "source": "https://www.decodetv.com/2026/09/07/netflix-raises-its-prices-in-uk-and-germany/"},
+    {"service": "Netflix", "country": "DE", "plan": "Standard", "currency": "EUR", "priceMinor": 1599, "cycle": "MONTH", "previousPriceMinor": 1399, "since": "2026-09-07", "source": "https://www.decodetv.com/2026/09/07/netflix-raises-its-prices-in-uk-and-germany/"},
+    {"service": "Netflix", "country": "DE", "plan": "Premium", "currency": "EUR", "priceMinor": 2199, "cycle": "MONTH", "previousPriceMinor": 1999, "since": "2026-09-07", "source": "https://www.decodetv.com/2026/09/07/netflix-raises-its-prices-in-uk-and-germany/"},
+    {"service": "Netflix", "country": "GB", "plan": "Standard with ads", "currency": "GBP", "priceMinor": 799, "cycle": "MONTH", "previousPriceMinor": 599, "since": "2026-09-07", "source": "https://subscriptionland.com/news/netflix-uk-price-increase-2026"},
+    {"service": "Netflix", "country": "GB", "plan": "Standard", "currency": "GBP", "priceMinor": 1399, "cycle": "MONTH", "previousPriceMinor": 1299, "since": "2026-09-07", "source": "https://subscriptionland.com/news/netflix-uk-price-increase-2026"},
+    {"service": "Netflix", "country": "GB", "plan": "Premium", "currency": "GBP", "priceMinor": 2099, "cycle": "MONTH", "previousPriceMinor": 1899, "since": "2026-09-07", "source": "https://subscriptionland.com/news/netflix-uk-price-increase-2026"},
+    {"service": "Spotify", "country": "GB", "plan": "Individual", "currency": "GBP", "priceMinor": 1299, "cycle": "MONTH", "previousPriceMinor": 1199, "since": "2025-11-01", "source": "https://www.musicbusinessworldwide.com/spotify-raises-uk-and-switzerland-premium-prices-again-as-analysts-see-us-hike-by-early-2026/"},
+    {"service": "Spotify", "country": "GB", "plan": "Duo", "currency": "GBP", "priceMinor": 1799, "cycle": "MONTH", "previousPriceMinor": 1699, "since": "2025-11-01", "source": "https://www.musicbusinessworldwide.com/spotify-raises-uk-and-switzerland-premium-prices-again-as-analysts-see-us-hike-by-early-2026/"},
+    {"service": "Spotify", "country": "GB", "plan": "Family", "currency": "GBP", "priceMinor": 2199, "cycle": "MONTH", "previousPriceMinor": 1999, "since": "2025-11-01", "source": "https://www.musicbusinessworldwide.com/spotify-raises-uk-and-switzerland-premium-prices-again-as-analysts-see-us-hike-by-early-2026/"}
+  ]
+}

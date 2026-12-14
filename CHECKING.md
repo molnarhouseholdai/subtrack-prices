@@ -1,0 +1,18 @@
+# Weekly price check
+
+Run once a week. Goal: keep `prices.json` correct for the main services in HU, GB, DE, FR, IT, ES, PT.
+
+## Services (streaming only), in priority order
+Video: Netflix, Disney+, HBO Max, Prime Video, YouTube Premium, Apple TV, SkyShowtime.
+Music: Spotify, Apple Music, Deezer, Tidal.
+
+Leave everything else out (telecoms, gyms, software, cloud storage, games, news): their prices aren't public in a comparable way.
+
+## Rules
+1. Prefer the service's own pricing or help page. Use reputable news only when the official page can't be read for that country. Put the page you used in `source`.
+2. Respect each site's robots.txt and terms. Don't log in, don't get around bot checks, and don't hammer sites: a few requests per service.
+3. Only change an entry when the price is confirmed. When it changed: set `previousPriceMinor` to the old `priceMinor`, set the new `priceMinor`, and set `since` to the start date (or the announcement date if unknown). If the start date is in the future, still record it: the app turns it into an announced price change.
+4. New entries (a service or country not listed yet) start with `previousPriceMinor: null` unless the previous price is also confirmed.
+5. Never guess. If sources disagree, leave the entry as it is.
+6. Keep the file valid JSON, update `updated`, and keep `version` at 1.
+7. Commit to `main` with a message listing what changed, e.g. `Netflix HU Standard 4 490 → 4 990 Ft`. If nothing changed, don't commit.
