@@ -1,6 +1,6 @@
 # SubTrack price list
 
-`prices.json` is the public list of official prices for video and music streaming services that the SubTrack Android app downloads about once a day. It holds no personal data.
+`prices.json` is the public list of official prices for streaming, music, software and gaming subscriptions that the SubTrack Android app downloads about once a day. It holds no personal data.
 
 When a subscription in the app still has a service's previous price (`previousPriceMinor`), the app suggests the new one (`priceMinor`). Nothing changes without the user's tap.
 

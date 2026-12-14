@@ -2,14 +2,18 @@
 
 Run once a week. Goal: keep `prices.json` correct for the main services in HU, GB, DE, FR, IT, ES, PT.
 
-## Services (streaming only), in priority order
-Video: Netflix, Disney+, HBO Max, Prime Video, YouTube Premium, Apple TV, SkyShowtime.
+## Services, in priority order
+Video streaming: Netflix, Disney+, HBO Max, Prime Video, YouTube Premium, Apple TV, SkyShowtime.
 Music: Spotify, Apple Music, Deezer, Tidal.
+Software: Microsoft 365, ChatGPT Plus, Claude Pro, Adobe Creative Cloud, Canva Pro, Duolingo.
+Gaming: Xbox Game Pass, PlayStation Plus, Nintendo Switch Online.
 
-Leave everything else out (telecoms, gyms, software, cloud storage, games, news): their prices aren't public in a comparable way.
+Service names must match the app's quick-add list. Leave everything else out (telecoms, gyms, news, cloud storage): their prices aren't public in a comparable way.
+
+Software and AI services often show prices only in US dollars or by the visitor's location. Only add them when a page states the local price for that country (e.g. EUR incl. VAT); don't convert from USD.
 
 ## Plans
-List every monthly plan a service sells in that country (e.g. Netflix Basic / Standard / Premium, SkyShowtime Standard with ads / Standard / Premium), using the plan names the service uses. The app shows these as choices and keeps a chosen plan's price up to date, so keep plan names stable between weeks.
+List every monthly plan a service sells in that country (e.g. Netflix Basic / Standard / Premium, SkyShowtime Standard with ads / Standard / Premium), using the plan names the service uses. Add yearly plans too, with `cycle: "YEAR"` (some, like Nintendo Switch Online, are yearly only). The app shows these as choices and keeps a chosen plan's price up to date, so keep plan names stable between weeks.
 
 ## Rules
 1. Prefer the service's own pricing or help page. Use reputable news only when the official page can't be read for that country. Put the page you used in `source`.
