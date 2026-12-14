@@ -8,6 +8,9 @@ Music: Spotify, Apple Music, Deezer, Tidal.
 
 Leave everything else out (telecoms, gyms, software, cloud storage, games, news): their prices aren't public in a comparable way.
 
+## Plans
+List every monthly plan a service sells in that country (e.g. Netflix Basic / Standard / Premium, SkyShowtime Standard with ads / Standard / Premium), using the plan names the service uses. The app shows these as choices and keeps a chosen plan's price up to date, so keep plan names stable between weeks.
+
 ## Rules
 1. Prefer the service's own pricing or help page. Use reputable news only when the official page can't be read for that country. Put the page you used in `source`.
 2. Respect each site's robots.txt and terms. Don't log in, don't get around bot checks, and don't hammer sites: a few requests per service.
