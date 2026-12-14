@@ -18,7 +18,10 @@ List every monthly plan a service sells in that country (e.g. Netflix Basic / St
 ## Rules
 1. Prefer the service's own pricing or help page. Use reputable news only when the official page can't be read for that country. Put the page you used in `source`.
 2. Respect each site's robots.txt and terms. Don't log in, don't get around bot checks, and don't hammer sites: a few requests per service.
-3. Only change an entry when the price is confirmed. When it changed: set `previousPriceMinor` to the old `priceMinor`, set the new `priceMinor`, and set `since` to the start date (or the announcement date if unknown). If the start date is in the future, still record it: the app turns it into an announced price change.
+3. Only change an entry when the price is confirmed. When it changed: set `previousPriceMinor` to the old `priceMinor`, set the new `priceMinor`, and set `since` to the start date (or the announcement date if unknown). `since` is always today or earlier.
+   - Every plan should show its last price change: where `previousPriceMinor` or `since` is missing, look for the last confirmed change (old price and date) and fill it in. Put that page in `changeSource` if it differs from `source`.
+   - Announced future changes go in `upcomingPriceMinor` + `upcomingSince` (future date) + `upcomingSource`, and `priceMinor` stays today's price. Only add one when the service itself (or its notice to subscribers, reported by reputable news) states the new price and the date.
+   - When an `upcomingSince` date has passed: move `priceMinor` to `previousPriceMinor`, `upcomingPriceMinor` to `priceMinor`, `upcomingSince` to `since`, and remove the three `upcoming*` fields.
 4. New entries (a service or country not listed yet) start with `previousPriceMinor: null` unless the previous price is also confirmed.
 5. Never guess. If sources disagree, leave the entry as it is.
 6. Keep the file valid JSON, update `updated`, and keep `version` at 1.

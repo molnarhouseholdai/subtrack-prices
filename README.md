@@ -17,5 +17,9 @@ When a subscription in the app still has a service's previous price (`previousPr
 | `previousPriceMinor` | The price before the latest change, or `null` |
 | `since` | ISO date the current price started (approximate when only a news date is known) |
 | `source` | Where the price was checked |
+| `changeSource` | Optional: where the last change (`previousPriceMinor`, `since`) was confirmed, when that's a different page |
+| `upcomingPriceMinor` | Optional: an officially announced future price. Leave out when nothing is announced |
+| `upcomingSince` | Optional: ISO date the announced price starts (in the future) |
+| `upcomingSource` | Optional: where the announcement was confirmed |
 
 How the weekly check updates this file is described in [CHECKING.md](CHECKING.md).
