@@ -53,6 +53,13 @@
     {"service": "Netflix", "country": "FR", "plan": "Standard with ads", "currency": "EUR", "priceMinor": 799, "cycle": "MONTH", "previousPriceMinor": null, "since": "2025-04-18", "source": "https://www.letribunaldunet.fr/hightech/netflix-augmentation-tarifs-2026-france.html"},
     {"service": "Netflix", "country": "FR", "plan": "Standard", "currency": "EUR", "priceMinor": 1499, "cycle": "MONTH", "previousPriceMinor": null, "since": "2025-04-18", "source": "https://www.letribunaldunet.fr/hightech/netflix-augmentation-tarifs-2026-france.html"},
     {"service": "Netflix", "country": "FR", "plan": "Premium", "currency": "EUR", "priceMinor": 2199, "cycle": "MONTH", "previousPriceMinor": null, "since": "2025-04-18", "source": "https://www.letribunaldunet.fr/hightech/netflix-augmentation-tarifs-2026-france.html"},
-    {"service": "SkyShowtime", "country": "HU", "plan": "Standard", "currency": "HUF", "priceMinor": 319000, "cycle": "MONTH", "previousPriceMinor": null, "since": null, "source": "https://www.skyshowtime.com/hu"}
+    {"service": "SkyShowtime", "country": "HU", "plan": "Standard", "currency": "HUF", "priceMinor": 319000, "cycle": "MONTH", "previousPriceMinor": null, "since": null, "source": "https://www.skyshowtime.com/hu"},
+    {"service": "HBO Max", "country": "HU", "plan": "Standard", "currency": "HUF", "priceMinor": 349000, "cycle": "MONTH", "previousPriceMinor": 279000, "since": "2025-11-06", "source": "https://www.hbomax.com/hu/hu"},
+    {"service": "HBO Max", "country": "HU", "plan": "Premium", "currency": "HUF", "priceMinor": 459000, "cycle": "MONTH", "previousPriceMinor": 389000, "since": "2025-11-06", "source": "https://www.hbomax.com/hu/hu"},
+    {"service": "HBO Max", "country": "HU", "plan": "Standard", "currency": "HUF", "priceMinor": 3490000, "cycle": "YEAR", "previousPriceMinor": null, "since": null, "source": "https://www.hbomax.com/hu/hu"},
+    {"service": "HBO Max", "country": "HU", "plan": "Premium", "currency": "HUF", "priceMinor": 4590000, "cycle": "YEAR", "previousPriceMinor": null, "since": null, "source": "https://www.hbomax.com/hu/hu"},
+    {"service": "Prime Video", "country": "HU", "plan": "Prime Video", "currency": "HUF", "priceMinor": 190000, "cycle": "MONTH", "previousPriceMinor": null, "since": null, "source": "https://filmnezo.hu/cikkek/melyik-elofizetes-eri-meg-2026-december"},
+    {"service": "YouTube Premium", "country": "HU", "plan": "Individual", "currency": "HUF", "priceMinor": 269000, "cycle": "MONTH", "previousPriceMinor": 239000, "since": "2026-10-01", "source": "https://index.hu/gazdasag/2026/08/24/youtube-premium-elofizetes-dragulas-aremelkedes/"},
+    {"service": "YouTube Premium", "country": "HU", "plan": "Family", "currency": "HUF", "priceMinor": 539000, "cycle": "MONTH", "previousPriceMinor": 479000, "since": "2026-10-01", "source": "https://index.hu/gazdasag/2026/08/24/youtube-premium-elofizetes-dragulas-aremelkedes/"}
   ]
 }
